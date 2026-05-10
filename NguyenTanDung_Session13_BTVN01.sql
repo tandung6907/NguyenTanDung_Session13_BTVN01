@@ -204,7 +204,7 @@ begin
 end //
  
 delimiter ;
-
+            
 -- kiem tra trigger sau khi sua
 -- test case 1: cap nhat sang ngay tuong lai -> thanh cong (khong bi chan)
 update appointments
